@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://enauylawana.github.io/triplicero/sitemap.xml
+Sitemap: https://www.triplicero.com.br/sitemap.xml
